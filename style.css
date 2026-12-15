@@ -222,12 +222,6 @@ h3 {
   flex-wrap: wrap;
 }
 
-.project-score {
-  font-weight: bold;
-  color: var(--accent);
-  white-space: nowrap;
-}
-
 .page-nav {
   display: flex;
   justify-content: space-between;
