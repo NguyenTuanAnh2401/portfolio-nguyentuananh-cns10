@@ -1,14 +1,13 @@
 :root {
-  --bg: #f6f7f9;
-  --surface: #ffffff;
-  --surface-alt: #f0f2f5;
-  --text: #1c222b;
-  --muted: #556070;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
-  --border: #dce1e8;
+  --bg: #0f1216;
+  --surface: #181c23;
+  --surface-alt: #222832;
+  --text: #eef2f7;
+  --muted: #9aa5b4;
+  --accent: #f59e0b;
+  --accent-soft: rgba(245, 158, 11, 0.14);
+  --border: #2c3440;
 }
-
 * {
   box-sizing: border-box;
 }
@@ -129,7 +128,7 @@ body {
 }
 
 .btn-outline {
-  background: #ffffff;
+  background: transparent;
   color: var(--accent);
 }
 
@@ -211,7 +210,7 @@ h3 {
   border-radius: 8px;
   padding: 18px 20px;
   margin-bottom: 16px;
-  background: #ffffff;
+  background: var(--surface);
 }
 
 .project-item-header {
