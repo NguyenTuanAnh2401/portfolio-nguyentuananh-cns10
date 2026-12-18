@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bài tập 2 – Chương 2: Khai thác dữ liệu và thông tin — Portfolio INF2501_10</title>
   <link rel="stylesheet" href="../style.css" />
 </head>
@@ -35,6 +35,7 @@
         <button type="button" class="btn" onclick="window.print()">In trang / Xuất PDF</button>
       </div>
     </aside>
+
     <div class="main-wrap">
       <main class="content">
         <div class="card">
@@ -46,7 +47,7 @@
         <div class="card">
           <h2>a) Mục tiêu bài tập</h2>
           <ul>
-            <li><strong>Yêu cầu của bài tập:</strong> Trình bày kết quả tìm kiếm học thuật bằng các toán từ nâng cao và bảng đánh giá nguồn tin đã thực hiện</li>
+            <li><strong>Yêu cầu của bài tập:</strong> Trình bày kết quả tìm kiếm học thuật bằng các toán tử nâng cao và bảng đánh giá nguồn tin đã thực hiện.</li>
             <li><strong>Kỹ năng số được rèn luyện:</strong> Biết cách kiểm chứng độ tin cậy của thông tin qua các tiêu chí rõ ràng; tinh chỉnh các từ khóa tra cứu có mục tiêu.</li>
           </ul>
         </div>
@@ -55,177 +56,171 @@
           <h2>b) Tóm tắt quá trình thực hiện</h2>
           <ul>
             <li>
-  <strong>Các bước thực hiện:</strong>
-  <ol>
-    <li><strong>Chọn chủ đề và xác định phạm vi tìm kiếm:</strong> Chọn chủ đề gắn với ngành <em>Biểu diễn nhạc cụ phương Tây</em>, xác định rõ mốc thời gian, ngôn ngữ và phạm vi nghiên cứu.</li>
-    <li><strong>Xây dựng bộ truy vấn bằng toán tử nâng cao:</strong> Kết hợp các toán tử <code>AND</code>, <code>OR</code>, <code>NOT</code>, ngoặc kép <code>"..."</code>, <code>site:</code> và <code>filetype:pdf</code> để lọc đúng tài liệu học thuật, hạn chế kết quả nhiễu.</li>
-    <li><strong>Tìm kiếm đa nguồn theo yêu cầu:</strong>
-      <ul>
-        <li>Cơ sở dữ liệu học thuật (Google Scholar, Microsoft Academic, CSDL thư viện trường).</li>
-        <li>Tạp chí khoa học chuyên ngành.</li>
-        <li>Sách chuyên khảo.</li>
-        <li>Các nguồn mở đáng tin cậy trên Internet (và ghi chú thêm nguồn bổ sung nếu khai thác).</li>
-      </ul>
-    </li>
-    <li><strong>Thu thập và sàng lọc tài liệu:</strong> Tập hợp ít nhất 10 tài liệu liên quan đến chủ đề (trong đó có tối thiểu 5 bài báo khoa học), ưu tiên các nguồn có toàn văn hoặc thông tin trích dẫn rõ ràng.</li>
-    <li><strong>Đánh giá độ tin cậy từng nguồn:</strong> Đối chiếu từng tài liệu theo đủ 4 tiêu chí trọng tâm: tác giả/cơ quan xuất bản, phương pháp nghiên cứu, mức độ trích dẫn và tính cập nhật; ghi nhận ngắn gọn ưu/nhược điểm.</li>
-    <li><strong>Lập bảng tổng hợp và xếp hạng:</strong> Tổng hợp toàn bộ nguồn vào bảng ma trận so sánh gồm thông tin cơ bản, loại nguồn, điểm đánh giá theo tiêu chí và mức độ tin cậy/xếp hạng.</li>
-    <li><strong>Biên soạn báo cáo và định dạng Harvard:</strong> Hoàn thiện báo cáo (3–4 trang), đính kèm bảng tổng hợp và chuẩn hóa danh mục tài liệu tham khảo theo định dạng Harvard trước khi xuất/nhúng sản phẩm cuối cùng lên <code>projects/bai-2.html</code>.</li>
-  </ol>
-</li>
+              <strong>Các bước thực hiện:</strong>
+              <ol>
+                <li><strong>Chọn chủ đề và xác định phạm vi tìm kiếm:</strong> Chọn chủ đề gắn với ngành <em>Biểu diễn nhạc cụ phương Tây</em>, xác định rõ mốc thời gian, ngôn ngữ và phạm vi nghiên cứu.</li>
+                <li><strong>Xây dựng bộ truy vấn bằng toán tử nâng cao:</strong> Kết hợp các toán tử <code>AND</code>, <code>OR</code>, <code>NOT</code>, ngoặc kép <code>"..."</code>, <code>site:</code> và <code>filetype:pdf</code> để lọc đúng tài liệu học thuật, hạn chế kết quả nhiễu.</li>
+                <li><strong>Tìm kiếm đa nguồn theo yêu cầu:</strong>
+                  <ul>
+                    <li>Cơ sở dữ liệu học thuật (Google Scholar, Microsoft Academic, CSDL thư viện trường).</li>
+                    <li>Tạp chí khoa học chuyên ngành.</li>
+                    <li>Sách chuyên khảo.</li>
+                    <li>Các nguồn mở đáng tin cậy trên Internet (và ghi chú thêm nguồn bổ sung nếu khai thác).</li>
+                  </ul>
+                </li>
+                <li><strong>Thu thập và sàng lọc tài liệu:</strong> Tập hợp ít nhất 10 tài liệu liên quan đến chủ đề (trong đó có tối thiểu 5 bài báo khoa học), ưu tiên các nguồn có toàn văn hoặc thông tin trích dẫn rõ ràng.</li>
+                <li><strong>Đánh giá độ tin cậy từng nguồn:</strong> Đối chiếu từng tài liệu theo đủ 4 tiêu chí trọng tâm: tác giả/cơ quan xuất bản, phương pháp nghiên cứu, mức độ trích dẫn và tính cập nhật; ghi nhận ngắn gọn ưu/nhược điểm.</li>
+                <li><strong>Lập bảng tổng hợp và xếp hạng:</strong> Tổng hợp toàn bộ nguồn vào bảng ma trận so sánh gồm thông tin cơ bản, loại nguồn, điểm đánh giá theo tiêu chí và mức độ tin cậy/xếp hạng.</li>
+                <li><strong>Biên soạn báo cáo và định dạng Harvard:</strong> Hoàn thiện báo cáo (3–4 trang), đính kèm bảng tổng hợp và chuẩn hóa danh mục tài liệu tham khảo theo định dạng Harvard trước khi xuất/nhúng sản phẩm cuối cùng lên <code>projects/bai-2.html</code>.</li>
+              </ol>
+            </li>
             <li><strong>Công cụ đã sử dụng:</strong> Sử dụng Google Search, Gemini AI để tra cứu, tổng hợp và kiểm chứng thông tin.</li>
-            <li><strong>Khó khăn gặp phải và cách giải quyết:</strong> Trong quá trình tìm kiếm thông tin và đánh giá, em gặp phải một số khó khăn như quá nhiều thông tin chưa được kiểm chứng, thiếu số liệu trích dẫn, chuẩn hóa định dạng Harvard,... .Để giải quyết, em tra cứu thông tin trên nhiều nguồn khác nhau nhằm kiểm chứng độ tin cậy, ngoài ra sử dụng thêm công cụ AI hỗ trợ sửa phần định dạng.</li>
+            <li><strong>Khó khăn gặp phải và cách giải quyết:</strong> Trong quá trình tìm kiếm thông tin và đánh giá, em gặp phải một số khó khăn như quá nhiều thông tin chưa được kiểm chứng, thiếu số liệu trích dẫn, chuẩn hóa định dạng Harvard... Để giải quyết, em tra cứu thông tin trên nhiều nguồn khác nhau nhằm kiểm chứng độ tin cậy, ngoài ra sử dụng thêm công cụ AI hỗ trợ sửa phần định dạng.</li>
           </ul>
         </div>
 
-    <div class="card">
-  <h2>c) Sản phẩm cuối cùng</h2>
+        <div class="card">
+          <h2>c) Sản phẩm cuối cùng</h2>
 
-  <div class="deliverable-box">
-    <p><strong>Chủ đề:</strong> Phương pháp học âm nhạc &nbsp;|&nbsp; <strong>Tệp báo cáo:</strong> <code>CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf</code> (4 trang)</p>
-    <p>
-      <a href="CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf" target="_blank" rel="noopener">Mở PDF trong tab mới</a>
-      |
-      <a href="CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf" download>Tải xuống PDF</a>
-    </p>
-    <object
-      data="CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf"
-      type="application/pdf"
-      width="100%"
-      height="600"
-    >
-      <iframe
-        src="CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf"
-        width="100%"
-        height="600"
-        title="CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf"
-      ></iframe>
-    </object>
-  </div>
+          <div class="deliverable-box">
+            <p><strong>Chủ đề:</strong> Phương pháp học âm nhạc &nbsp;|&nbsp; <strong>Tệp báo cáo:</strong> <code>CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf</code> (4 trang)</p>
+            <p>
+              <a href="../CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf" target="_blank" rel="noopener">Mở PDF trong tab mới</a>
+              |
+              <a href="../CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf" download>Tải xuống PDF</a>
+            </p>
+            <object
+              data="../CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf"
+              type="application/pdf"
+              width="100%"
+              height="600"
+            >
+              <iframe
+                src="../CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf"
+                width="100%"
+                height="600"
+                title="CNS_10_Nguyen_Tuan_Anh_Bai_2.pdf"
+              ></iframe>
+            </object>
+          </div>
 
-  <h3>Bảng tổng hợp nguồn tin &amp; đánh giá độ tin cậy</h3>
-  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>STT</th>
-          <th>Tài liệu</th>
-          <th>Tác giả</th>
-          <th>Cơ quan xuất bản</th>
-          <th>Phương pháp</th>
-          <th>Tính cập nhật</th>
-          <th>Độ tin cậy</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>1</td>
-          <td>Một số phương pháp dạy học lí thuyết âm nhạc theo hướng phát triển năng lực cho học sinh hệ trung cấp Trường Cao đẳng Nghệ thuật Hà Nội</td>
-          <td>Nguyễn Kim Ngân</td>
-          <td>Tạp chí Giáo dục - Viện Chiến lược và Chính sách Giáo dục</td>
-          <td>Phân tích và tổng kết kinh nghiệm thực tiễn</td>
-          <td>Mới (2024)</td>
-          <td>Cao</td>
-        </tr>
-        <tr>
-          <td>2</td>
-          <td>Bài tập trong dạy học lý thuyết âm nhạc cho sinh viên sư phạm nghệ thuật</td>
-          <td>Chi Mai Linh</td>
-          <td>Tạp chí Khoa học Việt Nam trực tuyến</td>
-          <td>Phân tích và tổng hợp lý thuyết</td>
-          <td>Khá mới (2020)</td>
-          <td>Cao</td>
-        </tr>
-        <tr>
-          <td>3</td>
-          <td>Học nhạc giúp giảm stress và tăng cường khả năng sáng tạo</td>
-          <td>Việt Thương Music</td>
-          <td>Việt Thương Music</td>
-          <td>Tổng hợp thông tin kết hợp quan sát thực tiễn</td>
-          <td>Mới (2024)</td>
-          <td>Cao</td>
-        </tr>
-        <tr>
-          <td>4</td>
-          <td>Music Theory Pedagogy: How It's Taught and Why It Matters</td>
-          <td>Serenade team</td>
-          <td>Serenade magazine</td>
-          <td>Tổng hợp thông tin và lý thuyết</td>
-          <td>Mới (2024)</td>
-          <td>Khá</td>
-        </tr>
-        <tr>
-          <td>5</td>
-          <td>Vận dụng phương pháp dạy học tích cực trong dạy học lý thuyết âm nhạc cho sinh viên khoa múa trường đại học Sân khấu - Điện ảnh Hà Nội</td>
-          <td>Nguyễn Thị Thu Hiền</td>
-          <td>Đại học Sư phạm Nghệ thuật Trung Ương</td>
-          <td>Tổng hợp thông tin và lý thuyết</td>
-          <td>Mới (2024)</td>
-          <td>Cao</td>
-        </tr>
-        <tr>
-          <td>6</td>
-          <td>Lý Thuyết Âm Nhạc Cho Người Mới Học</td>
-          <td>The Sun Symphony</td>
-          <td>The Sun Symphony</td>
-          <td>Tổng hợp lý thuyết</td>
-          <td>Cũ (2016)</td>
-          <td>Trung bình</td>
-        </tr>
-        <tr>
-          <td>7</td>
-          <td>Phương pháp rèn luyện ký xướng âm</td>
-          <td>Sưu tầm</td>
-          <td>Sonar Production</td>
-          <td>Tổng hợp thông tin và khái quát lại</td>
-          <td>Khá mới (2020)</td>
-          <td>Thấp</td>
-        </tr>
-        <tr>
-          <td>8</td>
-          <td>Kiến thức nhạc lý cơ bản cho người mới bắt đầu</td>
-          <td>Tony Tuan</td>
-          <td>Học viện âm nhạc SEAMI</td>
-          <td>Tổng hợp thông tin</td>
-          <td>Mới (2024)</td>
-          <td>Thấp</td>
-        </tr>
-        <tr>
-          <td>9</td>
-          <td>Lý thuyết âm nhạc cơ bản</td>
-          <td>Phạm Tú Hương</td>
-          <td>Trường Cao đẳng Sư phạm Trung ương - Nha Trang</td>
-          <td>Tổng hợp thông tin và khái quát lại</td>
-          <td>Cũ (2010)</td>
-          <td>Khá</td>
-        </tr>
-        <tr>
-          <td>10</td>
-          <td>Tác giả chia sẻ chuyện làm sách giáo khoa Âm nhạc chương trình mới</td>
-          <td>Hồng Linh</td>
-          <td>Nhà xuất bản giáo dục Việt Nam</td>
-          <td>Phỏng vấn</td>
-          <td>Mới (2024)</td>
-          <td>Cao</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+          <h3>Bảng tổng hợp nguồn tin &amp; đánh giá độ tin cậy</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>STT</th>
+                  <th>Tài liệu</th>
+                  <th>Tác giả</th>
+                  <th>Cơ quan xuất bản</th>
+                  <th>Phương pháp</th>
+                  <th>Tính cập nhật</th>
+                  <th>Độ tin cậy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Một số phương pháp dạy học lí thuyết âm nhạc theo hướng phát triển năng lực cho học sinh hệ trung cấp Trường Cao đẳng Nghệ thuật Hà Nội</td>
+                  <td>Nguyễn Kim Ngân</td>
+                  <td>Tạp chí Giáo dục - Viện Chiến lược và Chính sách Giáo dục</td>
+                  <td>Phân tích và tổng kết kinh nghiệm thực tiễn</td>
+                  <td>Mới (2024)</td>
+                  <td>Cao</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Bài tập trong dạy học lý thuyết âm nhạc cho sinh viên sư phạm nghệ thuật</td>
+                  <td>Chi Mai Linh</td>
+                  <td>Tạp chí Khoa học Việt Nam trực tuyến</td>
+                  <td>Phân tích và tổng hợp lý thuyết</td>
+                  <td>Khá mới (2020)</td>
+                  <td>Cao</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Học nhạc giúp giảm stress và tăng cường khả năng sáng tạo</td>
+                  <td>Việt Thương Music</td>
+                  <td>Việt Thương Music</td>
+                  <td>Tổng hợp thông tin kết hợp quan sát thực tiễn</td>
+                  <td>Mới (2024)</td>
+                  <td>Cao</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Music Theory Pedagogy: How It's Taught and Why It Matters</td>
+                  <td>Serenade team</td>
+                  <td>Serenade magazine</td>
+                  <td>Tổng hợp thông tin và lý thuyết</td>
+                  <td>Mới (2024)</td>
+                  <td>Khá</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>Vận dụng phương pháp dạy học tích cực trong dạy học lý thuyết âm nhạc cho sinh viên khoa múa trường đại học Sân khấu - Điện ảnh Hà Nội</td>
+                  <td>Nguyễn Thị Thu Hiền</td>
+                  <td>Đại học Sư phạm Nghệ thuật Trung Ương</td>
+                  <td>Tổng hợp thông tin và lý thuyết</td>
+                  <td>Mới (2024)</td>
+                  <td>Cao</td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td>Lý Thuyết Âm Nhạc Cho Người Mới Học</td>
+                  <td>The Sun Symphony</td>
+                  <td>The Sun Symphony</td>
+                  <td>Tổng hợp lý thuyết</td>
+                  <td>Cũ (2016)</td>
+                  <td>Trung bình</td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td>Phương pháp rèn luyện ký xướng âm</td>
+                  <td>Sưu tầm</td>
+                  <td>Sonar Production</td>
+                  <td>Tổng hợp thông tin và khái quát lại</td>
+                  <td>Khá mới (2020)</td>
+                  <td>Thấp</td>
+                </tr>
+                <tr>
+                  <td>8</td>
+                  <td>Kiến thức nhạc lý cơ bản cho người mới bắt đầu</td>
+                  <td>Tony Tuan</td>
+                  <td>Học viện âm nhạc SEAMI</td>
+                  <td>Tổng hợp thông tin</td>
+                  <td>Mới (2024)</td>
+                  <td>Thấp</td>
+                </tr>
+                <tr>
+                  <td>9</td>
+                  <td>Lý thuyết âm nhạc cơ bản</td>
+                  <td>Phạm Tú Hương</td>
+                  <td>Trường Cao đẳng Sư phạm Trung ương - Nha Trang</td>
+                  <td>Tổng hợp thông tin và khái quát lại</td>
+                  <td>Cũ (2010)</td>
+                  <td>Khá</td>
+                </tr>
+                <tr>
+                  <td>10</td>
+                  <td>Tác giả chia sẻ chuyện làm sách giáo khoa Âm nhạc chương trình mới</td>
+                  <td>Hồng Linh</td>
+                  <td>Nhà xuất bản giáo dục Việt Nam</td>
+                  <td>Phỏng vấn</td>
+                  <td>Mới (2024)</td>
+                  <td>Cao</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-  <div class="page-nav">
-    <a href="bai-1.html" class="btn btn-outline">← Bài trước</a>
-    <a href="../projects.html" class="btn btn-outline">Về danh mục Dự án</a>
-    <a href="bai-3.html" class="btn">Chuyển sang Bài 3 →</a>
-  </div>
-</div>
           <div class="page-nav">
-            
             <a href="bai-1.html" class="btn btn-outline">← Bài trước</a>
             <a href="../projects.html" class="btn btn-outline">Về danh mục Dự án</a>
             <a href="bai-3.html" class="btn">Chuyển sang Bài 3 →</a>
           </div>
         </div>
       </main>
+
       <footer class="site-footer">
         <strong>Họ và tên:</strong> Nguyễn Tuấn Anh &nbsp;|&nbsp;
         <strong>Mã sinh viên:</strong> 2652070002 &nbsp;|&nbsp;
@@ -236,4 +231,3 @@
   </div>
 </body>
 </html>
-
