@@ -35,6 +35,7 @@
         <button type="button" class="btn" onclick="window.print()">In trang / Xuất PDF</button>
       </div>
     </aside>
+
     <div class="main-wrap">
       <main class="content">
         <div class="card">
@@ -55,88 +56,88 @@
           <h2>b) Tóm tắt quá trình thực hiện</h2>
           <ul>
             <li>
-  <strong>Các bước thực hiện:</strong>
-  <ol>
-    <li><strong>Lựa chọn 3 tác vụ học tập:</strong> Xác định 3 tác vụ gắn với ngành <em>Biểu diễn nhạc cụ phương Tây</em>: (1) tóm tắt tài liệu học thuật về sư phạm âm nhạc, (2) giải thích khái niệm phức tạp (ví dụ: hòa thanh nâng cao hoặc đối âm), (3) tạo bộ câu hỏi ôn tập cho một chủ đề.</li>
-    <li><strong>Thiết kế 3 phiên bản prompt cho từng tác vụ:</strong>
-      <ul>
-        <li><strong>Prompt cơ bản:</strong> Yêu cầu ngắn gọn, đơn giản.</li>
-        <li><strong>Prompt cải tiến:</strong> Bổ sung ngữ cảnh, mục tiêu, ràng buộc và cấu trúc đầu ra rõ ràng.</li>
-        <li><strong>Prompt nâng cao:</strong> Áp dụng kỹ thuật prompt engineering như <em>role prompting</em>, <em>chain-of-thought</em> và <em>few-shot examples</em>.</li>
-      </ul>
-    </li>
-    <li><strong>Thử nghiệm và so sánh kết quả:</strong> Chạy lần lượt các phiên bản prompt trên cùng một mô hình ngôn ngữ lớn (ví dụ: Gemini / ChatGPT), ghi nhận sự khác biệt về độ chính xác, chiều sâu và tính ứng dụng.</li>
-    <li><strong>Phân tích hiệu quả từng cấp độ:</strong> Đối chiếu lý do các prompt có cấu trúc và ví dụ mẫu cho kết quả vượt trội hơn prompt cơ bản, đồng thời chỉ ra điểm cần kiểm chứng lại.</li>
-    <li><strong>Tổng hợp nguyên tắc và đóng gói báo cáo:</strong> Đúc kết bộ mẹo viết prompt hiệu quả từ thực nghiệm, lập bảng so sánh prompt – kết quả kèm ảnh chụp màn hình các bước, xuất báo cáo (3–4 trang) và nhúng vào <code>projects/bai-3.html</code>.</li>
-  </ol>
-</li>
+              <strong>Các bước thực hiện:</strong>
+              <ol>
+                <li><strong>Lựa chọn 3 tác vụ học tập:</strong> Xác định 3 tác vụ gắn với ngành <em>Biểu diễn nhạc cụ phương Tây</em>: (1) tóm tắt tài liệu học thuật về sư phạm âm nhạc, (2) giải thích khái niệm phức tạp (ví dụ: hòa thanh nâng cao hoặc đối âm), (3) tạo bộ câu hỏi ôn tập cho một chủ đề.</li>
+                <li><strong>Thiết kế 3 phiên bản prompt cho từng tác vụ:</strong>
+                  <ul>
+                    <li><strong>Prompt cơ bản:</strong> Yêu cầu ngắn gọn, đơn giản.</li>
+                    <li><strong>Prompt cải tiến:</strong> Bổ sung ngữ cảnh, mục tiêu, ràng buộc và cấu trúc đầu ra rõ ràng.</li>
+                    <li><strong>Prompt nâng cao:</strong> Áp dụng kỹ thuật prompt engineering như <em>role prompting</em>, <em>chain-of-thought</em> và <em>few-shot examples</em>.</li>
+                  </ul>
+                </li>
+                <li><strong>Thử nghiệm và so sánh kết quả:</strong> Chạy lần lượt các phiên bản prompt trên cùng một mô hình ngôn ngữ lớn (ví dụ: Gemini / ChatGPT), ghi nhận sự khác biệt về độ chính xác, chiều sâu và tính ứng dụng.</li>
+                <li><strong>Phân tích hiệu quả từng cấp độ:</strong> Đối chiếu lý do các prompt có cấu trúc và ví dụ mẫu cho kết quả vượt trội hơn prompt cơ bản, đồng thời chỉ ra điểm cần kiểm chứng lại.</li>
+                <li><strong>Tổng hợp nguyên tắc và đóng gói báo cáo:</strong> Đúc kết bộ mẹo viết prompt hiệu quả từ thực nghiệm, lập bảng so sánh prompt – kết quả kèm ảnh chụp màn hình các bước, xuất báo cáo (3–4 trang) và nhúng vào <code>projects/bai-3.html</code>.</li>
+              </ol>
+            </li>
             <li><strong>Công cụ đã sử dụng:</strong> Sử dụng Gemini AI để chạy các prompt từ cơ bản đến cải tiến và nâng cao, sau đó dùng Microsoft Word để tổng hợp và đánh giá các kết quả nhận lại được từ AI.</li>
-            <li><strong>Khó khăn gặp phải và cách giải quyết:</strong> Khi thực hành viết prompt, việc AI trả kết quả không chính xác hoặc sử dụng các kĩ thuật prompt enginneering không hợp lý gây ảnh hưởng đến phần đánh giá cuối cùng của bài tập. Để khắc phục, em cần hiểu rõ và luyện tập cách sử dụng đúng các kĩ thuật, đồng thời kiểm tra kết quả AI trả lại có hợp lý và đúng trọng tâm hay không.</li>
+            <li><strong>Khó khăn gặp phải và cách giải quyết:</strong> Khi thực hành viết prompt, việc AI trả kết quả không chính xác hoặc sử dụng các kĩ thuật prompt engineering không hợp lý gây ảnh hưởng đến phần đánh giá cuối cùng của bài tập. Để khắc phục, em cần hiểu rõ và luyện tập cách sử dụng đúng các kĩ thuật, đồng thời kiểm tra kết quả AI trả lại có hợp lý và đúng trọng tâm hay không.</li>
           </ul>
         </div>
 
-       <div class="card">
-  <h2>c) Sản phẩm cuối cùng</h2>
-  <p>Báo cáo thực nghiệm prompt engineering (3 mức độ: Cơ bản, Cải tiến, Nâng cao) cho 3 tác vụ học tập gắn với âm nhạc.</p>
+        <div class="card">
+          <h2>c) Sản phẩm cuối cùng</h2>
+          <p>Báo cáo thực nghiệm prompt engineering (3 mức độ: Cơ bản, Cải tiến, Nâng cao) cho 3 tác vụ học tập gắn với âm nhạc.</p>
 
-  <div class="deliverable-box">
-    <p><strong>Tệp báo cáo:</strong> <code>CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf</code> (29 trang)</p>
-    <p>
-      <a href="../CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf" target="_blank" rel="noopener">Mở PDF trong tab mới</a>
-      |
-      <a href="../CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf" download>Tải xuống PDF</a>
-    </p>
-    <object
-      data="../CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf"
-      type="application/pdf"
-      width="100%"
-      height="640"
-    >
-      <iframe
-        src="../CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf"
-        width="100%"
-        height="640"
-        title="CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf"
-      ></iframe>
-    </object>
-  </div>
+          <div class="deliverable-box">
+            <p><strong>Tệp báo cáo:</strong> <code>CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf</code> (29 trang)</p>
+            <p>
+              <a href="../CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf" target="_blank" rel="noopener">Mở PDF trong tab mới</a>
+              |
+              <a href="../CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf" download>Tải xuống PDF</a>
+            </p>
+            <object
+              data="../CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf"
+              type="application/pdf"
+              width="100%"
+              height="640"
+            >
+              <iframe
+                src="../CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf"
+                width="100%"
+                height="640"
+                title="CNS_10_Nguyen_Tuan_Anh_Bai_3.pdf"
+              ></iframe>
+            </object>
+          </div>
 
-  <h3>Bảng tổng hợp thử nghiệm prompt</h3>
-  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Tác vụ</th>
-          <th>Cơ bản</th>
-          <th>Cải tiến</th>
-          <th>Nâng cao</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>1. Tóm tắt tài liệu (Tạp chí Âm nhạc học số 17 – Nhạc viện TP.HCM)</td>
-          <td>Liệt kê bề nổi dạng văn bản xuôi</td>
-          <td>Giới hạn ~600 từ, chia mục tiêu &amp; ý nghĩa</td>
-          <td>Role + quy trình đa bước, giữ thuật ngữ chuyên ngành</td>
-        </tr>
-        <tr>
-          <td>2. Giải thích khái niệm (“Bát man tấn cống”, tr. 25)</td>
-          <td>Nêu nghĩa từ nguyên &amp; bối cảnh chung</td>
-          <td>Chia định nghĩa, nguồn gốc, bản chất</td>
-          <td>Góc nhìn âm nhạc học, hơi điệu &amp; ví dụ thực tiễn</td>
-        </tr>
-        <tr>
-          <td>3. Bộ câu hỏi ôn tập (“Cải lương nói lối”, tr. 32)</td>
-          <td>5 câu hỏi tự luận nhận biết</td>
-          <td>5 câu hỏi kèm đáp án &amp; giải thích</td>
-          <td>Phân bổ kịch bản/tâm lý &amp; câu hỏi mở chuẩn nghiên cứu</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
+          <h3>Bảng tổng hợp thử nghiệm prompt</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tác vụ</th>
+                  <th>Cơ bản</th>
+                  <th>Cải tiến</th>
+                  <th>Nâng cao</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1. Tóm tắt tài liệu (Tạp chí Âm nhạc học số 17 – Nhạc viện TP.HCM)</td>
+                  <td>Liệt kê bề nổi dạng văn bản xuôi</td>
+                  <td>Giới hạn ~600 từ, chia mục tiêu &amp; ý nghĩa</td>
+                  <td>Role + quy trình đa bước, giữ thuật ngữ chuyên ngành</td>
+                </tr>
+                <tr>
+                  <td>2. Giải thích khái niệm (“Bát man tấn cống”, tr. 25)</td>
+                  <td>Nêu nghĩa từ nguyên &amp; bối cảnh chung</td>
+                  <td>Chia định nghĩa, nguồn gốc, bản chất</td>
+                  <td>Góc nhìn âm nhạc học, hơi điệu &amp; ví dụ thực tiễn</td>
+                </tr>
+                <tr>
+                  <td>3. Bộ câu hỏi ôn tập (“Cải lương nói lối”, tr. 32)</td>
+                  <td>5 câu hỏi tự luận nhận biết</td>
+                  <td>5 câu hỏi kèm đáp án &amp; giải thích</td>
+                  <td>Phân bổ kịch bản/tâm lý &amp; câu hỏi mở chuẩn nghiên cứu</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-  <p><strong>Nguyên tắc &amp; mẹo rút ra:</strong> Kiểm soát định lượng đầu ra, áp dụng hợp lý kỹ thuật prompting (role, chain-of-thought, few-shot) và điều chỉnh văn phong theo mục đích học tập.</p>
-</div>
+          <p><strong>Nguyên tắc &amp; mẹo rút ra:</strong> Kiểm soát định lượng đầu ra, áp dụng hợp lý kỹ thuật prompting (role, chain-of-thought, few-shot) và điều chỉnh văn phong theo mục đích học tập.</p>
+
           <div class="page-nav">
             <a href="bai-2.html" class="btn btn-outline">← Bài trước</a>
             <a href="../projects.html" class="btn btn-outline">Về danh mục Dự án</a>
@@ -144,6 +145,7 @@
           </div>
         </div>
       </main>
+
       <footer class="site-footer">
         <strong>Họ và tên:</strong> Nguyễn Tuấn Anh &nbsp;|&nbsp;
         <strong>Mã sinh viên:</strong> 2652070002 &nbsp;|&nbsp;
@@ -154,4 +156,3 @@
   </div>
 </body>
 </html>
-
