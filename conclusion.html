@@ -35,6 +35,7 @@
         <button type="button" class="btn" onclick="window.print()">In trang / Xuất PDF</button>
       </div>
     </aside>
+
     <div class="main-wrap">
       <main class="content">
         <div class="card">
@@ -45,19 +46,28 @@
 
         <div class="card">
           <h2>1. Trải nghiệm và cảm nhận cá nhân</h2>
-          <div class="card-placeholder">[Tự viết cảm nhận chân thực của bạn về quá trình thực hiện Portfolio]</div>
+          <p>Quá trình xây dựng và hoàn thiện portfolio <strong>INF2501_10</strong> trên GitHub Pages cho em thấy rõ giá trị của việc làm sản phẩm số có cấu trúc, thay vì chỉ lưu trữ tài liệu rời rạc.</p>
+          <ul>
+            <li><strong>Chọn nền tảng và thẩm mỹ:</strong> Việc chuyển từ trình tạo trang kéo-thả sang HTML/CSS tự quản lý giúp em giữ được bố cục dọc gọn gàng, dễ in ấn, dùng phông Times New Roman đồng nhất và chủ động chỉnh sửa từng chi tiết giao diện.</li>
+            <li><strong>Kiểm chứng và kỷ luật vận hành:</strong> Từ quản lý tệp, đường dẫn trên GitHub Pages đến tra cứu học thuật và trích dẫn Harvard, việc rà soát từng commit trên nhánh <code>main</code> và theo dõi GitHub Actions giúp hồ sơ rõ ràng, bền và dễ cập nhật lâu dài.</li>
+          </ul>
         </div>
 
         <div class="card">
           <h2>2. Những kiến thức và kỹ năng quan trọng nhất đã tiếp thu</h2>
-          <div class="card-placeholder">[Tóm tắt kiến thức 6 chương và kỹ năng số trọng tâm]</div>
+          <ul>
+            <li><strong>Tổ chức mã nguồn &amp; xuất bản web tĩnh:</strong> Quản lý cây thư mục (<code>index.html</code>, <code>projects/</code>, <code>style.css</code>, <code>tuananh.jpg</code>), chuẩn hóa tên tệp không khoảng trắng và triển khai qua GitHub Pages.</li>
+            <li><strong>Điều hướng &amp; nhúng tài nguyên:</strong> Xử lý đường dẫn tương đối (<code>../</code>), nhúng PDF báo cáo/biên bản và video thuyết trình sao cho vừa đọc trên web vừa tải được bản gốc.</li>
+            <li><strong>Tối ưu trình bày &amp; in ấn:</strong> Điều chỉnh CSS bố cục, chân trang và quy tắc <code>@media print</code> để nút <em>In trang / Xuất PDF</em> hoạt động ổn định.</li>
+            <li><strong>Đánh giá thông tin &amp; trách nhiệm số:</strong> Kết hợp đối chiếu nguồn học thuật, kiểm chứng đầu ra AI và giữ tính minh bạch xuyên suốt hồ sơ.</li>
+          </ul>
         </div>
 
         <div class="card">
           <h2>3. Điểm tâm đắc nhất và những thách thức đã gặp phải</h2>
           <ul>
-            <li><strong>Điểm tâm đắc nhất:</strong> [Điền sau]</li>
-            <li><strong>Thách thức và cách giải quyết:</strong> [Điền sau]</li>
+            <li><strong>Điểm tâm đắc nhất:</strong> Hoàn thiện hệ thống trang đồng nhất từ <code>index.html</code> qua các bài tập đến <code>conclusion.html</code> với bố cục dọc sạch sẽ, dễ kiểm tra và in ấn trực tiếp.</li>
+            <li><strong>Thách thức và cách giải quyết:</strong> Phát sinh lỗi 404 do tên tệp/đường dẫn, thẻ HTML đóng lệch ở một số trang, khung PDF nhúng làm kẹt bản xem trước khi in và cache trình duyệt hiển thị bản cũ. Cách giải quyết là chuẩn hóa tên tệp, rà soát cấu trúc thẻ trước khi commit, tách/ẩn khung nhúng khi in bằng <code>@media print</code> và kiểm tra lại sau khi Actions báo xanh bằng <code>Ctrl + F5</code>.</li>
           </ul>
         </div>
 
@@ -77,6 +87,7 @@
           </div>
         </div>
       </main>
+
       <footer class="site-footer">
         <strong>Họ và tên:</strong> Nguyễn Tuấn Anh &nbsp;|&nbsp;
         <strong>Mã sinh viên:</strong> 2652070002 &nbsp;|&nbsp;
@@ -87,4 +98,3 @@
   </div>
 </body>
 </html>
-
