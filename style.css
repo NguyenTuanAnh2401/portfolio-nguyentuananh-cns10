@@ -301,3 +301,26 @@ h3 {
     font-size: 11pt;
   }
 }
+@media print {
+  .sidebar,
+  .sidebar-actions,
+  .page-nav,
+  .deliverable-box object,
+  .deliverable-box iframe {
+    display: none !important;
+  }
+
+  .layout {
+    display: block;
+  }
+
+  .content {
+    width: 100%;
+    padding: 0;
+  }
+
+  .card {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+}
